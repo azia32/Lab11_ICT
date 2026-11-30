@@ -30,9 +30,9 @@ total_with_backups_gb = total_with_backups_mb / 1024
 
 # --- Output ---
 print("Student:", student_name)
-print("Total storage (MB):", total_mb)
-print("Approx. total storage (GB):", total_gb)
-print("Ideal transfer time (seconds):", transfer_seconds)
-print("Ideal transfer time (minutes):", transfer_minutes)
-print("Storage with backups (MB):", total_with_backups_mb)
-print("Storage with backups (GB):", total_with_backups_gb)
+print(f"Total storage (MB): {total_mb:.2f}")
+print(f"Approx. total storage (GB): {total_gb:.2f}")
+print(f"Ideal transfer time (seconds): {transfer_seconds:.2f}")
+print(f"Ideal transfer time (minutes): {transfer_minutes:.2f}")
+print(f"Storage with backups (MB): {total_with_backups_mb:.2f}")
+print(f"Storage with backups (GB): {total_with_backups_gb:.2f}")
