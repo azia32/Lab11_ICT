@@ -4,7 +4,13 @@
 student_name = input("Enter your name: ")
 file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
+
+# Ask again until the speed is more than 0 (a speed of 0 would divide by zero)
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
+while upload_speed_mbps <= 0:
+    print("Upload speed must be more than 0. Try again.")
+    upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
+
 number_of_backup_copies = int(input("Enter number of backup copies: "))
 
 # --- Processing ---
