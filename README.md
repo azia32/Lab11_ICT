@@ -56,8 +56,7 @@ Storage with backups (GB): 0.6591796875
 
 ## Author
 
-- Name: YOUR NAME
-- Student ID: YOUR ID
-- Group: YOUR GROUP
+- Name: Ahmed Zia
+- Student ID: 584503
 - Course: CS-117
 - Institution: NUST
