@@ -1,4 +1,4 @@
-# Digital File Storage & Transfer Estimator
+# Storage Estimator - Main Version
 
 CS-117 Lab 10
 
